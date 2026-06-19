@@ -58,7 +58,7 @@
             transform: scale(1.05);
         }
 
-        
+  
         #principal{
             font-family: "Titan One";
             background-color: #FF8C42;
@@ -103,7 +103,6 @@
            object-fit: cover; 
         }
 
-
         #botaoprincipal{
             width: fit-content;
             border-radius:12px;
@@ -123,31 +122,33 @@
             transform: scale(1.1);
         }
 
+    
         #produtos{
             font-family: "Titan One";
-            margin-bottom: 30px;
-
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 16px;
+            margin: 0 auto 30px;
+            max-width: 1100px;
             padding: 0 16px;
             box-sizing: border-box;
         }
         #produtos h1{
             width: 100%;
             text-align: left;
-            max-width: 1100px;
-            margin: 0 auto 10px;
-            padding-left: 16px;
-            box-sizing: border-box;
+            margin: 0 0 10px;
+        }
+
+        #grade-produtos{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+            align-items: stretch; 
+            gap: 16px;
         }
         .cardprodutos{
             background-color: white;
             width: 212px;
-            height: 400px;
+
+            min-height: 325px;
             border-radius: 12px;
-            overflow: hidden;
             padding: 14px;
             text-align: center;
             box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
@@ -193,11 +194,11 @@
             padding: 5px;
         }
 
-        
+      
         #rodape{
             background-color: #383535;
             color: white;
-            font-family: Fredoka; 
+            font-family: Fredoka;
             font-weight: 700;
             padding: 16px 0;
         }
@@ -240,9 +241,10 @@
  </div>
  <div id="produtos">
         <h1>Nossos Lanches!</h1>
+        <div id="grade-produtos">
         <div class="cardprodutos">
             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxnbQf3GpysPABlEoGJeWExgvrGloVqJDH2Bp0ACQLz0YOY7IWVy4t-0c&s=10" alt="imagem de pizza">
-            <h2>Pizza</h2>
+            <h2>Pizza de calabresa</h2>
             <p class="textoproduto">Deliciosa pizza de calabresa preparada com molho especial, queijo derretido e generosas fatias de calabresa.</p>
             <p>R$49,99</p>
             <a href="">Pedir agora!</a>
@@ -280,6 +282,7 @@
             <p>R$9,99</p>
             <a href="">Pedir agora!</a>
             <div class="promocao">Promoção!</div>
+        </div>
         </div>
  </div>
  <div id="rodape">
