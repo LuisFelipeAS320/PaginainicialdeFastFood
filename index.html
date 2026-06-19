@@ -10,15 +10,12 @@
     <style>
         body{
             background-color: #FFF4E6;
-            height: 100vh;
             margin: 0;
-          
-            
         }
         #cabecalho{
             background-color: #FF0A03;
             color: white;
-            font-family:bungee; 
+            font-family: Bungee;
             padding: 20px;
             position: sticky;
             top:0;
@@ -26,128 +23,149 @@
             display: flex;
             align-items:center;
             justify-content: space-between;
-            
+            gap: 20px;
         }
         #logo{
             width: fit-content;
-            display: inline-block;
-           
+            flex-shrink: 0;
         }
         #cabecalho form{
             display: inline-block;
             width: 40%;
-            
         }
 
         #busca{
-        display: inline-block;
-        width: 98%;
-        border-radius: 8px;
-        border-color: black;
-        border-style: none;
-
+            display: inline-block;
+            width: 98%;
+            border-radius: 8px;
+            border-color: black;
+            border-style: none;
+            padding: 6px 0;
         }
         #menu{
             width: fit-content;
-            
+            flex-shrink: 0;
         }
         #menu a{
             color: white;
             text-decoration: none;
             margin-right: 8px;
             display: inline-block;
-            transition: 0.3;
+            transition: 0.3s;
         }
         #menu a:hover{
             text-decoration: underline;
             transform: scale(1.05);
         }
+
+        
         #principal{
-            font-family: Titan One;
+            font-family: "Titan One";
             background-color: #FF8C42;
             position: relative;
-            width: 80%;
+            width: 90%;
             display: flex;
-            margin-top: 30px;
-            margin-left: 110px;
+            margin: 30px auto;
             border-radius: 12px;
             box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
-           
-            
+            max-width: 1100px;
+            overflow: hidden; 
         }
         #textoprincipal{
-          width: 50%;
-          text-align: center;
-          
+            width: 50%;
+            text-align: center;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            padding: 24px 30px 30px;
+            box-sizing: border-box;
+        }
+        #textoprincipal h1{
+
+            font-size: clamp(1.4rem, 2.6vw, 2.2rem);
+            margin: 0 0 16px;
         }
         #textoprincipal p{
-            font-family: Fridoka;
+            font-family: Fredoka; 
+            font-size: clamp(0.85rem, 1.1vw, 1rem);
+            line-height: 1.5;
         }
-        #imagemprincipal{ 
-        width: 50%;
-        
+        #imagemprincipal{
+            width: 50%;
+            flex-shrink: 0;
         }
         #imagemprincipal img{
-           
            width: 100%;
-           display:inline-block ;
+           display:block;
            height: 100%;
-           border-radius: 0px 12px 12px 0px;
+           object-fit: cover; 
         }
+
+
         #botaoprincipal{
-            position: absolute;
-            left: 220px;
-            bottom: 27px;
             width: fit-content;
-            border-radius:12px ;
-            
+            border-radius:12px;
         }
         #botaoprincipal a{
          color: black;
          text-decoration: none;
          background-color: #FFC107;
-         padding: 12px;
+         padding: 12px 20px;
          border-radius: 12px;
-         transition: 0.3s;  
-         display: inline-block; 
+         transition: 0.3s;
+         display: inline-block;
         }
         #botaoprincipal a:hover{
             text-decoration: underline;
             background-color: #856508;
             transform: scale(1.1);
-           
         }
+
         #produtos{
-            font-family: Titan one;
-            display: inline-block;
+            font-family: "Titan One";
             margin-bottom: 30px;
+
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 16px;
+            padding: 0 16px;
+            box-sizing: border-box;
         }
         #produtos h1{
-            margin-left: 16px;
+            width: 100%;
+            text-align: left;
+            max-width: 1100px;
+            margin: 0 auto 10px;
+            padding-left: 16px;
+            box-sizing: border-box;
         }
         .cardprodutos{
             background-color: white;
             width: 212px;
-            height: 325px;
+            height: 400px;
             border-radius: 12px;
             overflow: hidden;
             padding: 14px;
-            margin-left: 12px;
             text-align: center;
-            display: inline-block;
             box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
-            font-family: Fridoka;
+            font-family: Fredoka; 
             position: relative;
-           
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
         }
         .textoproduto{
             font-size: 11px;
         }
         .cardprodutos img{
-            width: 200px;
+            width: 100%;
             height: 125px;
             border-radius: 12px;
-            
+            object-fit: cover;
         }
         .cardprodutos a{
             background-color: #FFC107;
@@ -168,17 +186,21 @@
             position: absolute;
             font-weight: bold;
             background-color: #FF0A03;
+            color: white;
             top: 0px;
             right: 0px;
             border-radius: 12px;
             padding: 5px;
         }
+
+        
         #rodape{
             background-color: #383535;
-            font-family: roboto;
+            color: white;
+            font-family: Fredoka; 
             font-weight: 700;
-            
-        } 
+            padding: 16px 0;
+        }
         #rodape p{
             text-align: center;
         }
@@ -208,19 +230,19 @@
     <div id="textoprincipal">
         <h1>Seu lanche favorito a poucos cliques!</h1> 
         <p>No Lanche Fácil, você encontra uma grande variedade de lanches, pizzas, porções e bebidas preparados com ingredientes de qualidade e muito sabor. Nossa missão é oferecer praticidade, rapidez e uma experiência deliciosa em cada pedido. Escolha seus produtos favoritos, faça seu pedido online e receba tudo quentinho e fresquinho no conforto da sua casa. Com promoções especiais e entrega eficiente, matar a fome nunca foi tão fácil.</p>
+        <div id="botaoprincipal">
+            <a href="">Pedir já!</a>
+        </div>
     </div>
     <div id="imagemprincipal">
         <img src="https://t3.ftcdn.net/jpg/03/34/88/16/240_F_334881645_vLmn5Hs1YyIYY1r0fcGGNAGZ0HL4ix8T.jpg" alt="">        
-    </div>
-    <div id="botaoprincipal">
-        <a href="">Pedir já!</a>
     </div>
  </div>
  <div id="produtos">
         <h1>Nossos Lanches!</h1>
         <div class="cardprodutos">
             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxnbQf3GpysPABlEoGJeWExgvrGloVqJDH2Bp0ACQLz0YOY7IWVy4t-0c&s=10" alt="imagem de pizza">
-            <h2>Pizza de calabresa</h2>
+            <h2>Pizza</h2>
             <p class="textoproduto">Deliciosa pizza de calabresa preparada com molho especial, queijo derretido e generosas fatias de calabresa.</p>
             <p>R$49,99</p>
             <a href="">Pedir agora!</a>
